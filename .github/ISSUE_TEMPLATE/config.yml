@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📋 Xem Danh sách Yêu cầu (Issues)
+    url: https://github.com/nda2801/foodgo-requirements/issues
+    about: Tra cứu toàn bộ NEED, FEAT, UC, SUPL và Change Request của dự án FoodGo
+  - name: 🔗 Xem Ma trận Truy vết (Traceability Matrix)
+    url: https://github.com/nda2801/foodgo-requirements/blob/main/docs/Traceability-Matrix.md
+    about: Xem ma trận liên kết hai chiều NEED -> FEAT -> UC -> SUPL
+  - name: 🎯 Xem Milestones (Baselines theo Phase)
+    url: https://github.com/nda2801/foodgo-requirements/milestones
+    about: Theo dõi tiến độ các Baseline Phase 1 (MVP), Phase 2 (Enhanced), Phase 3 (Advanced)

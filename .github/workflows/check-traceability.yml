@@ -1,0 +1,30 @@
+name: Check Traceability
+
+on:
+  schedule:
+    - cron: '0 9 * * 1' # 9h sáng thứ Hai hàng tuần
+  workflow_dispatch:    # Cho phép chạy kiểm tra thủ công
+
+jobs:
+  check-gaps:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find orphan UC (UC không liên kết FEAT)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "=== Kiểm tra Traceability: Tìm các UC chưa liên kết FEAT cha ==="
+          ORPHANS=$(gh issue list --repo "${{ github.repository }}" --state all --label "use-case" \
+            --json number,title,body \
+            --jq '.[] | select((.body // "") | test("FEAT ID:\\s*FEAT-\\d+") | not) | "UC #\(.number): \(.title)"')
+          if [ -z "$ORPHANS" ]; then
+            echo "✅ Kiểm tra hoàn tất: 100% Use Cases đều có liên kết FEAT ID hợp lệ (0 GAP)."
+          else
+            echo "⚠️ CẢNH BÁO TRACEABILITY GAP — Các UC sau chưa khai báo FEAT ID:"
+            echo "$ORPHANS"
+            exit 1
+          fi
