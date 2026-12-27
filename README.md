@@ -58,9 +58,10 @@
 
 ## 5. Liên kết nhanh (Quick Links)
 
+- 📊 **[Bảng Kanban 6 cột — FoodGo Requirement Tracker (Public Project)](https://github.com/users/nda2801/projects/4)**
 - 📋 **[Danh sách toàn bộ Yêu cầu (Issues)](https://github.com/nda2801/foodgo-requirements/issues)**
 - ➕ **[Tạo Yêu cầu mới từ Chuẩn Mẫu (4 Issue Templates)](https://github.com/nda2801/foodgo-requirements/issues/new/choose)**
-- 🏷️ **[Hệ thống 20 Nhãn phân loại (Labels)](https://github.com/nda2801/foodgo-requirements/labels)**
+- 🏷️ **[Hệ thống 22 Nhãn phân loại (Labels)](https://github.com/nda2801/foodgo-requirements/labels)**
 - 🎯 **[Các mốc Baseline (Milestones Phase 1–3)](https://github.com/nda2801/foodgo-requirements/milestones)**
 - 🔗 **[Ma trận Truy vết Yêu cầu (Traceability Matrix)](docs/Traceability-Matrix.md)**
 - ⚙️ **[GitHub Actions — Tự động hóa RM](https://github.com/nda2801/foodgo-requirements/actions)**

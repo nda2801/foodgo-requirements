@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 📊 Xem Bảng Kanban 6 cột (Requirement Tracker)
+    url: https://github.com/users/nda2801/projects/4
+    about: Xem trạng thái trực quan các yêu cầu FoodGo trên bảng GitHub Projects
   - name: 📋 Xem Danh sách Yêu cầu (Issues)
     url: https://github.com/nda2801/foodgo-requirements/issues
     about: Tra cứu toàn bộ NEED, FEAT, UC, SUPL và Change Request của dự án FoodGo
